@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.teskwork36.noirchat",
+      "sha256_cert_fingerprints": ["77:5B:F8:D7:46:91:49:3F:97:D4:CD:27:2D:A5:48:3B:FC:62:7D:38:1E:99:C2:8A:D7:40:3B:A9:E5:1E:0C:2E"]
+    }
+  }
+]
