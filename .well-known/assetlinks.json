@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.teskwork36.noirchat",
-      "sha256_cert_fingerprints": ["77:5B:F8:D7:46:91:49:3F:97:D4:CD:27:2D:A5:48:3B:FC:62:7D:38:1E:99:C2:8A:D7:40:3B:A9:E5:1E:0C:2E"]
+      "sha256_cert_fingerprints": ["21:A4:C9:3A:9C:5C:25:A8:DC:3E:4C:1B:BD:8F:5E:9B:05:96:15:09:4B:FC:2D:05:E6:DF:90:6A:E2:DD:F8:B0"]
     }
   }
 ]
